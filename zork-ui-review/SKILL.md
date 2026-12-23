@@ -1,6 +1,10 @@
 ---
 name: artis-ui-review
 description: Review Artis (Astro/Tailwind) UI code for project-specific accessibility, component usage, theming, and UX conventions. Use for audits of .astro/.ts/.tsx/.css UI files in packages/admin or packages/site when asked to check UI guideline compliance.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Artis UI Review

@@ -1,6 +1,10 @@
 ---
 name: mobile-responsiveness
 description: Build responsive, mobile-first web applications. Use when implementing responsive layouts, touch interactions, mobile navigation, or optimizing for various screen sizes. Triggers on responsive design, mobile-first, breakpoints, touch events, viewport.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Mobile Responsiveness

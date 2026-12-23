@@ -1,6 +1,10 @@
 ---
 name: code-ux-review
 description: Combined senior-engineer and product UX review for code changes and UI output. Use when asked to evaluate code quality, duplication, architecture, componentization, or UI consistency, accessibility, microcopy, hierarchy, and user experience; respond with bullet points.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Code + UX Review

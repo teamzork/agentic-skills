@@ -1,6 +1,10 @@
 ---
 name: daniel-testing-approach
-description: Opinionated testing approach for API and business logic in apps that use a route -> controller -> service architecture. Use this skill whenever writing, planning, or reviewing tests for API endpoints, backend services, or business logic. Triggers on any test-writing task involving controllers, services, routes, Prisma/data access mocking, or backend behavior validation. Also use when the user asks "what should I test?" or "how should I test this?" for backend code.
+description: Opinionated testing approach for API and business logic in apps that use an architecture with routes, controllers and services. Use this skill whenever writing, planning, or reviewing tests for API endpoints, backend services, or business logic. Triggers on any test-writing task involving controllers, services, routes, Prisma/data access mocking, or backend behavior validation. Also use when the user asks "what should I test?" or "how should I test this?" for backend code.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Daniel Testing Approach

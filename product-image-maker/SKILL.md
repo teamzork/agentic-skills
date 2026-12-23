@@ -1,6 +1,10 @@
 ---
 name: product-image-maker
 description: Create marketing/product images (README hero banners, OG/social cards, landing-page heroes, app-store graphics) that look like they belong to the product — designed from the app's own UI design system, generated as 5 distinct concept options to choose from, then rendered to pixel-exact PNGs. Use when asked for a hero image, README banner, social/OG card, product screenshot graphic, or any on-brand marketing visual for an app.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Product Image Maker

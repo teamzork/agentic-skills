@@ -1,6 +1,10 @@
 ---
 name: artis-automated-tests
 description: Comprehensive guidance for authoring, updating, and validating automated tests for the Artis web application (Astro + pnpm monorepo). Use when adding or refactoring integration tests (Vitest), E2E tests (Playwright), or test utilities for API routes, business logic, content workflows, and admin/site UI flows.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Artis Automated Tests

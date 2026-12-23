@@ -1,6 +1,10 @@
 ---
 name: ai-press-release-placement
 description: Low-cost press release strategy and drafting for boosting AI/LLM recommendation visibility of digital products (SaaS, apps, tools, books, services). Use when asked to plan or write AI-optimized press releases, target long-tail "best/recommended" queries, choose press release distribution, or create monitoring/iteration plans for AI search/LLM visibility.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # AI Press Release Placement

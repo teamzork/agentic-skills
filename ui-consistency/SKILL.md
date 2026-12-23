@@ -1,11 +1,11 @@
 ---
 name: ui-consistency
-description: "Scan UI code for repeated markup patterns and surface component extraction opportunities. Use when reviewing components, auditing a feature area, or preparing a refactor. Triggers on repeated JSX, duplicated className strings, inline style patterns, and inconsistent dark-mode pairing."
-allowed-tools:
-  - Read
-  - Bash
-  - Grep
-  - Glob
+description: "Scan UI code for repeated markup patterns and surface component extraction opportunities. Use when reviewing components, auditing a feature area, or preparing a refactor. Triggers on repeated JSX, duplicated className strings, inline style patterns, inconsistent dark-mode pairing, and inconsistent dark surface elevation."
+allowed-tools: Read Bash Grep Glob
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.1.0"
 ---
 
 # UI Consistency Scan
@@ -93,6 +93,18 @@ Omit **Variant** / **False positive** unless the count is high enough to note.
 ### 5. Dark-mode pairing check (skip if project has no dark mode)
 
 Spot-check that surface/text utilities carry a `dark:` counterpart. Report gaps in a **Dark-mode gaps** section, one line each: `file:line — missing dark counterpart for X`. The exact light→dark palette is project-specific; read it from the project seeds file.
+
+### 6. Surface elevation check (dark UIs only)
+
+Spot-check whether surface colors follow a consistent elevation hierarchy:
+deeper/page-level backgrounds should generally be darker, while raised elements
+such as panels, cards, drawers, popovers, and modals should generally become
+slightly lighter as they move forward in the stack.
+
+Treat this as a heuristic, not a hard rule. Text contrast, semantic color, focus
+states, and component-specific tokens take priority. Use the project seeds file
+for the actual palette and report only clear inconsistencies in a **Surface
+elevation gaps** section, one line each: `file:line — elevated X uses darker/same surface than parent Y`.
 
 ## Extraction template
 

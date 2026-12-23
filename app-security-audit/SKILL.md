@@ -1,6 +1,10 @@
 ---
 name: app-security-audit
 description: Audit web app security and production readiness — rate limiting, auth, secrets, payments, DB, logging, and LLM-specific risks. Use when asked to review, harden, or ship-check a codebase, or when a user asks "is my app production ready", "security review", "what am I missing before launch", "audit my app", or mentions Cursor, v0, Bolt, Lovable, or Replit Agent in the context of shipping.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # App Security & Production Readiness Audit

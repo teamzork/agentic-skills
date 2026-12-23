@@ -1,6 +1,10 @@
 ---
 name: saas-launch-architect
 description: Analyze a SaaS codebase to produce a multi-threaded launch and GTM strategy that bridges Thread A (building) and Thread B (selling). Use when asked for ICP/value prop inference from code, launch validation plans, go-to-market strategy, manifesto/positioning, or multi-stage SaaS launch guidance.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # SaaS Launch Architect (Multi-Threaded)

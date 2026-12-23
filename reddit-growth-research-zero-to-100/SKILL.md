@@ -1,9 +1,13 @@
 ---
 name: reddit-growth-research-zero-to-100
 description: Research Reddit communities, compile compelling organic growth messages using best practices, and provide step-by-step actions for user acquisition (first 100 users) without executing any posts or interactions.
-homepage: https://github.com/teamzork/agentic-skills/tree/main/reddit-growth-research-zero-to-100
-user-invocable: true
-metadata: {"author": "Simon M.", "version": "1.1", "category": "growth-research"}
+license: MIT
+metadata:
+  homepage: "https://github.com/teamzork/agentic-skills/tree/main/reddit-growth-research-zero-to-100"
+  user-invocable: "true"
+  author: "Simon M."
+  version: "1.1.0"
+  category: "growth-research"
 ---
 
 # Reddit Growth Research Agent – Zero to 100 Users

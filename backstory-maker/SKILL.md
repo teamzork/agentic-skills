@@ -1,6 +1,10 @@
 ---
 name: backstory-maker
 description: Generate founder/company backstory narratives using the StoryBrand 8-beat framework. Use when writing About Us pages, onboarding sequences (email 3-4), investor updates, or Founder's Story content to deepen established relationships.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Backstory of the Guide (StoryBrand Framework)

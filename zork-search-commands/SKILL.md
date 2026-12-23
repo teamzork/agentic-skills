@@ -1,6 +1,10 @@
 ---
 name: artis-search-commands
 description: Fast search and file-finding workflows for the Artis repo using rg/fd, including preferred commands, disallowed slow tools, and search strategy. Use when deciding how to locate files or content, or when replacing grep/find/ls -R patterns.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Artis Search Commands

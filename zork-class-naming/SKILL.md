@@ -1,6 +1,10 @@
 ---
 name: artis-class-naming
 description: Apply Artis HTML class naming conventions and semantic-structure guidelines when adding or updating markup or CSS classes in this repo. Use when naming new classes, refactoring class names, or reviewing markup for consistency with the project's class naming pattern and examples.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Artis Class Naming

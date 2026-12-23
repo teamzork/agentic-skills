@@ -1,6 +1,10 @@
 ---
 name: app-design-audit
 description: Audit UI/UX execution against core visual design principles, layout, typography, color, accessibility (WCAG), motion, and consistency. Use when asked to review, critique, or improve an application's interface, product screens, website, dashboard, or design system, or to identify improvement opportunities and actionable fixes.
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # App Design Audit

@@ -1,6 +1,10 @@
 ---
 name: private-public-export
 description: "Create and maintain a clean public release repo from a private source using a strict allowlist and release-only commits. Use when a private repo should remain the source of truth but needs a public export with selected files, a one-time overwrite, and ongoing scripted syncs."
+license: MIT
+metadata:
+  author: "teamzork"
+  version: "1.0.0"
 ---
 
 # Private Public Export
